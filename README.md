@@ -60,7 +60,7 @@ Para usar em rede com várias pessoas, hospede em um servidor web (Apache ou Ngi
 ```bash
 php artisan test          # testes automatizados
 npm run build             # recompilar o visual após mudar telas
-php artisan db:seed --class=ExemploSeeder   # dados fictícios (não use no banco real)
+php artisan db:seed --class=DemonstracaoSeeder   # dados fictícios para apresentação (não use no banco real)
 ```
 
 Regra importante do código: o saldo dos produtos só é alterado por `app/Services/EstoqueService.php`, que impede saldo negativo e registra cada movimentação.
